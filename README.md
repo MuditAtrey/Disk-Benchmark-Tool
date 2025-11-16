@@ -28,6 +28,16 @@ runs 4 tests:
 
 creates temp files, tests them, cleans up after.
 
+## results
+
+internal drive:
+
+![internal drive test](internal%20drive%20test.png)
+
+external drive:
+
+![external boot drive test](external%20boot%20drive%20test.png)
+
 ---
 
 mudit
